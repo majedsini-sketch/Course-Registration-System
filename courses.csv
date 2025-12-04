@@ -1,0 +1,81 @@
+course_code,course_name,credits
+ARAB-101,Arabic Language 1,3
+ARAB-201,Arabic Language 2,3
+BIO-110,General Biology 1,3
+BIO-321,Biology for Biomedical Engineering,3
+CHEM-110,General Chemistry 1,3
+CHEM-281,General Chemistry Lab,1
+COMM-101,General Physics 1,3
+CPIT-110,Programming and Problem Solving,3
+EE-201,Structured Computer Programming,2
+EE-202,Object-Oriented Computer Programming,3
+EE-250,Basic Electrical Circuits,4
+EE-300,Complex Analysis,3
+EE-301,Electrical Circuits and Systems,3
+EE-302,Electromagnetic Fields,4
+EE-303,Electrical Measurements and Instrumentation,5
+EE-305,Discrete Mathematics,3
+EE-306,Electrical Engineering Technologies,3
+EE-311,Electronics 1,4
+EE-312,Electronics 2,6
+EE-321,Introduction to Communications,4
+EE-331,Principles of Automatic Control,4
+EE-332,Numerical Methods,3
+EE-341,Electromechanical Energy Conversion 1,5
+EE-351,Electrical Power Systems 1,5
+EE-360,Digital Design 1,4
+EE-361,Digital Computer Organization,3
+EE-364,Advanced Programming,3
+EE-366,Microprocessors and Microcontrollers,3
+EE-367,Data Structures and Algorithms,3
+EE-370,Biomedical Primer,4
+EE-372,Physiology,3
+EE-374,Experimental & Data Analysis,3
+EE-390,Summer Training,2
+EE-404,Power Systems Lab,2
+EE-405,Machines Lab,2
+EE-413,Communication Circuits,6
+EE-421,Communication Theory 1,5
+EE-423,Electromagnetic Waves,5
+EE-425,Communication Systems,5
+EE-441,Electromechanical Energy Conversion 1,5
+EE-442,Power Electronics 1,5
+EE-451,Electrical Power Systems 3,5
+EE-453,Power Transmission and Distribution,5
+EE-454,Switchgear and Protection of Power Systems I,5
+EE-460,Digital Design II,4
+EE-462,Computer Communication Networks,3
+EE-463,Operating Systems,4
+EE-470,Signals & Systems,4
+EE-471,Instrumentation,3
+EE-472,Imaging Systems,3
+EE-474,Safety Reliability & Maintenance,4
+EE-499,Senior Project,4
+ELIS-101,English Language 1,2
+ELIS-102,English Language 2,2
+ELIS-103,English Language 3,2
+ELIS-104,English Language 4,2
+ELIS-111,English Language 1,3
+ELIS-112,English Language 2,3
+ELIS-113,English Language 3,3
+IE-200,Technical Communication Skills,2
+IE-201,Engineering Design 1,3
+IE-202,Engineering Design 2,2
+IE-255,Engineering Economy,3
+IE-256,Engineering Management,2
+IE-301,Workforce Skills,4
+IE-331,Probability and Statistics,3
+ISLS-101,Islamic Culture 1,2
+ISLS-201,Islamic Culture 2,2
+ISLS-301,Islamic Culture 3,2
+ISLS-401,Islamic Culture 4,2
+MATH-110,General Mathematics 1,3
+MATH-204,Differential Equations,3
+MATH-206,Calculus II for Engineers,4
+MATH-207,Calculus III for Engineers,4
+MENG-102,Engineering Graphics,3
+MEP-261,Thermodynamics 1,5
+PHYS-110,General Physics 1,3
+PHYS-202,General Physics 2,4
+PHYS-281,General Physics Lab,1
+STAT-110,General Statistics 1,3
